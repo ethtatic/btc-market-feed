@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "exchange": "Kraken Spot",
+  "market": "XBT/USD (BTC/USD)",
+  "fetched_at_utc": "2026-11-29T09:45:06Z",
+  "quote": {
+    "price_usd": 58526.9,
+    "price_timestamp_utc": "2026-11-29T09:45:04Z",
+    "timestamp_basis": "kraken_trade_execution_time",
+    "ticker_last_price_usd": 58530.0
+  },
+  "daily": {
+    "completed_candles": 720,
+    "last_completed_candle": {
+      "start_utc": "2026-11-28T00:00:00Z",
+      "end_utc": "2026-11-29T00:00:00Z",
+      "open": 59863.8,
+      "high": 60203.9,
+      "low": 58890.0,
+      "close": 59323.2,
+      "volume_btc": 2405.58103105,
+      "trades": 117716
+    },
+    "previous_completed_candle": {
+      "start_utc": "2026-11-27T00:00:00Z",
+      "end_utc": "2026-11-28T00:00:00Z",
+      "open": 60498.0,
+      "high": 62139.1,
+      "low": 58728.7,
+      "close": 59863.7,
+      "volume_btc": 4959.97722986,
+      "trades": 168471
+    },
+    "last_completed_close_change_pct": -0.9,
+    "sma50_usd": 73781.14,
+    "sma200_usd": 71705.01,
+    "rsi14_wilder": 26.02,
+    "last_30_completed_high_usd": 81179.6,
+    "last_30_completed_low_usd": 55100.0
+  },
+  "four_hour": {
+    "completed_candles": 720,
+    "last_completed_candle": {
+      "start_utc": "2026-11-29T04:00:00Z",
+      "end_utc": "2026-11-29T08:00:00Z",
+      "open": 59245.6,
+      "high": 59592.9,
+      "low": 59211.8,
+      "close": 59327.4,
+      "volume_btc": 211.83675417,
+      "trades": 13673
+    },
+    "rsi14_wilder": 41.97,
+    "last_42_completed_high_usd": 64520.3,
+    "last_42_completed_low_usd": 57210.7,
+    "last_42_completed_volume_btc": 29725.7427
+  },
+  "data_quality": {
+    "valid_4h_history_at_least_7_days": true,
+    "valid_daily_history_at_least_400_completed": true,
+    "missing_candles": false,
+    "forming_candle_excluded": true,
+    "spot_etf_flow_data_included": false
+  },
+  "source_endpoints": [
+    "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=240",
+    "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+    "https://api.kraken.com/0/public/Ticker?pair=XBTUSD"
+  ]
+}
