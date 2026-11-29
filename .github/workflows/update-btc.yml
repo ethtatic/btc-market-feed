@@ -1,0 +1,41 @@
+name: Update BTC/USD market feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc-market-feed
+  cancel-in-progress: false
+
+jobs:
+  update-market-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check calculations without network
+        run: python -m unittest discover -s tests -v
+      - name: Fetch Kraken public market data
+        run: python scripts/update_market_data.py
+      - name: Commit updated snapshots
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/latest.json data/4h.json data/daily.json data/briefing.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update BTC/USD market snapshots'
+            git push
+          else
+            echo 'No changes detected'
+          fi
