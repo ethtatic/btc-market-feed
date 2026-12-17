@@ -2,16 +2,26 @@
   "schema_version": 1,
   "exchange": "Kraken Spot",
   "market": "XBT/USD (BTC/USD)",
-  "fetched_at_utc": "2026-12-16T21:43:41Z",
+  "fetched_at_utc": "2026-12-17T02:24:48Z",
   "quote": {
-    "price_usd": 43955.5,
-    "price_timestamp_utc": "2026-12-16T21:43:40Z",
+    "price_usd": 44760.5,
+    "price_timestamp_utc": "2026-12-17T02:24:47Z",
     "timestamp_basis": "kraken_trade_execution_time",
-    "ticker_last_price_usd": 43955.5
+    "ticker_last_price_usd": 44751.8
   },
   "daily": {
     "completed_candles": 720,
     "last_completed_candle": {
+      "start_utc": "2026-12-16T00:00:00Z",
+      "end_utc": "2026-12-17T00:00:00Z",
+      "open": 44238.7,
+      "high": 45196.0,
+      "low": 42450.8,
+      "close": 43980.8,
+      "volume_btc": 6446.13377653,
+      "trades": 206163
+    },
+    "previous_completed_candle": {
       "start_utc": "2026-12-15T00:00:00Z",
       "end_utc": "2026-12-16T00:00:00Z",
       "open": 45700.0,
@@ -21,39 +31,29 @@
       "volume_btc": 8468.09085638,
       "trades": 195376
     },
-    "previous_completed_candle": {
-      "start_utc": "2026-12-14T00:00:00Z",
-      "end_utc": "2026-12-15T00:00:00Z",
-      "open": 47570.5,
-      "high": 47989.6,
-      "low": 45038.0,
-      "close": 45700.0,
-      "volume_btc": 5592.79310107,
-      "trades": 168667
-    },
-    "last_completed_close_change_pct": -3.2,
-    "sma50_usd": 62932.71,
-    "sma200_usd": 69417.57,
-    "rsi14_wilder": 27.69,
-    "last_30_completed_high_usd": 65633.5,
+    "last_completed_close_change_pct": -0.58,
+    "sma50_usd": 62196.31,
+    "sma200_usd": 69268.7,
+    "rsi14_wilder": 27.35,
+    "last_30_completed_high_usd": 65378.7,
     "last_30_completed_low_usd": 40702.6
   },
   "four_hour": {
     "completed_candles": 720,
     "last_completed_candle": {
-      "start_utc": "2026-12-16T16:00:00Z",
-      "end_utc": "2026-12-16T20:00:00Z",
-      "open": 42796.3,
-      "high": 43825.9,
-      "low": 42450.8,
-      "close": 43736.8,
-      "volume_btc": 1833.43264609,
-      "trades": 49477
+      "start_utc": "2026-12-16T20:00:00Z",
+      "end_utc": "2026-12-17T00:00:00Z",
+      "open": 43736.8,
+      "high": 44239.5,
+      "low": 43653.0,
+      "close": 43980.8,
+      "volume_btc": 1058.24826897,
+      "trades": 30195
     },
-    "rsi14_wilder": 37.54,
-    "last_42_completed_high_usd": 50629.7,
+    "rsi14_wilder": 39.43,
+    "last_42_completed_high_usd": 50428.1,
     "last_42_completed_low_usd": 42450.8,
-    "last_42_completed_volume_btc": 38406.3732
+    "last_42_completed_volume_btc": 37909.5669
   },
   "data_quality": {
     "valid_4h_history_at_least_7_days": true,
