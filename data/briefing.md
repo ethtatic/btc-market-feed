@@ -1,24 +1,24 @@
 # BTC/USD market-data snapshot — Kraken Spot
 
-**Collected:** 2026-12-22T21:57:22Z UTC
-**Last observed price:** $47,917.30
-**Price timestamp:** 2026-12-22T21:57:21Z UTC
+**Collected:** 2026-12-23T02:20:17Z UTC
+**Last observed price:** $46,869.60
+**Price timestamp:** 2026-12-23T02:20:17Z UTC
 **Timestamp basis:** `kraken_trade_execution_time` (retrieval time is not a trade timestamp).
 
 ## Completed UTC daily candles
-- Last candle: 2026-12-21T00:00:00Z to 2026-12-22T00:00:00Z
-- Last close: $44,995.70
-- Change versus prior completed close: -3.04%
-- SMA50 / SMA200: $58,935.27 / $68,716.25
-- Wilder RSI(14): 33.92
+- Last candle: 2026-12-22T00:00:00Z to 2026-12-23T00:00:00Z
+- Last close: $47,965.60
+- Change versus prior completed close: +6.60%
+- SMA50 / SMA200: $58,361.07 / $68,650.88
+- Wilder RSI(14): 43.36
 - Observed last 30-day high/low: $64,520.30 / $40,702.60
 
 ## Completed four-hour candles
-- Last candle: 2026-12-22T16:00:00Z to 2026-12-22T20:00:00Z
-- Last close: $45,388.60
-- Wilder RSI(14): 47.24
-- Observed 7-day high/low: $47,445.40 / $42,450.80
-- Seven-day volume: 35,521.7585 BTC
+- Last candle: 2026-12-22T20:00:00Z to 2026-12-23T00:00:00Z
+- Last close: $47,965.60
+- Wilder RSI(14): 64.41
+- Observed 7-day high/low: $49,500.00 / $42,450.80
+- Seven-day volume: 38,165.4077 BTC
 
 ## Raw traceable data
 [latest.json](latest.json) · [4h.json](4h.json) · [daily.json](daily.json)
