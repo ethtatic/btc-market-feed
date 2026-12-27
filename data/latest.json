@@ -2,12 +2,12 @@
   "schema_version": 1,
   "exchange": "Kraken Spot",
   "market": "XBT/USD (BTC/USD)",
-  "fetched_at_utc": "2026-12-27T07:14:23Z",
+  "fetched_at_utc": "2026-12-27T14:37:05Z",
   "quote": {
-    "price_usd": 49507.0,
-    "price_timestamp_utc": "2026-12-27T07:14:18Z",
+    "price_usd": 49872.4,
+    "price_timestamp_utc": "2026-12-27T14:37:04Z",
     "timestamp_basis": "kraken_trade_execution_time",
-    "ticker_last_price_usd": 49507.0
+    "ticker_last_price_usd": 49872.4
   },
   "daily": {
     "completed_candles": 720,
@@ -41,19 +41,19 @@
   "four_hour": {
     "completed_candles": 720,
     "last_completed_candle": {
-      "start_utc": "2026-12-27T00:00:00Z",
-      "end_utc": "2026-12-27T04:00:00Z",
-      "open": 49298.1,
-      "high": 49419.7,
-      "low": 49100.5,
-      "close": 49258.2,
-      "volume_btc": 467.60532546,
-      "trades": 16843
+      "start_utc": "2026-12-27T08:00:00Z",
+      "end_utc": "2026-12-27T12:00:00Z",
+      "open": 49567.7,
+      "high": 50162.3,
+      "low": 49506.2,
+      "close": 49979.3,
+      "volume_btc": 427.32158636,
+      "trades": 21236
     },
-    "rsi14_wilder": 57.37,
+    "rsi14_wilder": 62.87,
     "last_42_completed_high_usd": 51340.0,
     "last_42_completed_low_usd": 44422.6,
-    "last_42_completed_volume_btc": 37714.4771
+    "last_42_completed_volume_btc": 37982.4623
   },
   "data_quality": {
     "valid_4h_history_at_least_7_days": true,
