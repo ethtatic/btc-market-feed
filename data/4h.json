@@ -1,19 +1,9 @@
 {
   "exchange": "Kraken Spot",
   "interval_minutes": 240,
-  "fetched_at_utc": "2026-12-29T18:00:10Z",
+  "fetched_at_utc": "2026-12-29T23:37:39Z",
   "forming_candle_excluded": true,
   "candles": [
-    {
-      "start_utc": "2026-12-19T16:00:00Z",
-      "end_utc": "2026-12-19T20:00:00Z",
-      "open": 47208.1,
-      "high": 47221.2,
-      "low": 46546.5,
-      "close": 46889.4,
-      "volume_btc": 806.70013979,
-      "trades": 26071
-    },
     {
       "start_utc": "2026-12-19T20:00:00Z",
       "end_utc": "2026-12-20T00:00:00Z",
@@ -603,6 +593,16 @@
       "close": 48239.4,
       "volume_btc": 440.79236936,
       "trades": 23942
+    },
+    {
+      "start_utc": "2026-12-29T16:00:00Z",
+      "end_utc": "2026-12-29T20:00:00Z",
+      "open": 48223.6,
+      "high": 48288.4,
+      "low": 47684.0,
+      "close": 47791.4,
+      "volume_btc": 771.22246823,
+      "trades": 27421
     }
   ]
 }
