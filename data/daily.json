@@ -1,7 +1,7 @@
 {
   "exchange": "Kraken Spot",
   "interval_minutes": 1440,
-  "fetched_at_utc": "2026-12-30T06:24:43Z",
+  "fetched_at_utc": "2026-12-30T15:09:02Z",
   "forming_candle_excluded": true,
   "candles": [
     {
